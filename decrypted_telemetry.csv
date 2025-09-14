@@ -1,0 +1,16 @@
+n,Stage 1 Merlin Block 1 1C Version Estimated,Stage 2 Merlin BlOCK 1 1C ver.Estim,Stage1 Block 2 Merlin 1C+ Version not flown Estimated,Stage2 Block 2 Merlin 1C+ Version not flown Estimated,"Stage 1 ""v1.1"" merlin 1D Version Estimated","Stage 2 ""v1.1"" merlin 1D Version Estimated"
+Diameter(m),366,366,366,366,366,366
+Lenght(m),~30.1 ,~10.0 ,~40.9 ,~14.2 ,~40.9,~14.6 
+Empty mass(tonnes),~19.24 ,~3.1 ,~24.7 ,~3.1 ,~28 ,~4.7 
+Propellant Mass(tonnes),~239.3 ,~48.9 ,~335.4 ,~48.9 ,~411 ,~73.4 
+Total Mass(tonnes),~258.5 ,~52 ,~356.4,~48.9 ,~411 ,~73.4
+Engine,Merline 1C,Merlin Vac,Merlin 1C+,Merlin Vac,Merlin 1D,Merlin 1D Vac
+Engine Mfgr,SpaceX,SpaceX,SpaceX,SpaceX,SpaceX,SpaceX
+Fuel,RP1,RP1,RP1,RP1,RP1,RP1
+Oxidizer,LOX,LOX,LOX,LOX,LOX,LOX
+Thrust(SL tons),387825,0,510294,0,598.75 ,0
+Thrust(Vac tons),442938,42.18 ,566633,41.96 ,0,45
+ISP(SL sec),266,0,275,0,282,0
+ISP(Vac sec),304,336,304,336,311,~340 
+Burn Time(sec),180,346,170,345,0,0
+No. engines ,9,1,9,1,9,0
